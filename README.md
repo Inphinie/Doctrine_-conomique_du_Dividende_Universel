@@ -1,3 +1,17 @@
+# 🌍 Doctrine Économique du Dividende Universel
+### Optimisation des Modèles de Financement & Architecture Numérique de Distribution
+
+> **"L'UBI ne doit pas être un coût pour la société, mais un dividende sur le capital commun."**
+
+## 📖 À propos
+Ce dépôt héberge la recherche, les modèles économiques et les spécifications techniques pour une refonte structurelle du Revenu de Base Universel (UBI). Contrairement aux modèles basés sur la redistribution fiscale du travail, nous proposons une **pré-distribution** basée sur la capture des rentes non productives.
+
+## 🔑 Piliers du Projet
+* **Financement par la Rente** : Taxe sur la Valeur Foncière (LVT), Dividende Carbone et Taxe sur les Transactions Financières.
+* **Modélisation Dynamique** : Utilisation du modèle Levy pour démontrer les multiplicateurs fiscaux positifs (+12% PIB).
+* **Architecture Web3** : Distribution via registres distribués, identité souveraine (Proof of Humanity) et monnaie fondante (Demurrage) pour maximiser la vélocité.
+* **Gouvernance** : Stratégie d'implémentation via la Politique Simultanée (Simpol).
+
 # **Doctrine Économique du Dividende Universel : Optimisation des Modèles de Financement par la Capture de Rente et Architecture Numérique de Distribution**
 
 ## **Résumé Exécutif**
